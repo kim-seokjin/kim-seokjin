@@ -18,9 +18,11 @@
 
 ---
 
-### 🌱 Open Source: Open WebUI
-I contributed to [Open WebUI](https://github.com/open-webui/open-webui), a popular self-hosted AI interface:
-- Co-authored **[PR #17282](https://github.com/open-webui/open-webui/pull/17282)**
+### 🌱 Open Source Contributions
+- **[Vercel AI SDK](https://github.com/vercel/ai)** — the TypeScript toolkit for building AI-powered applications
+  - Reported **[#23375](https://github.com/vercel/ai/issues/23375)** and fixed it in **[PR #23377](https://github.com/vercel/ai/pull/23377)** — documented message metadata in the stream protocol (`messageMetadata` on `start`/`finish` parts and the `message-metadata` chunk) → [📖 See the docs](https://ai-sdk.dev/docs/ai-sdk-ui/stream-protocol#message-metadata-part)
+- **[Open WebUI](https://github.com/open-webui/open-webui)** — a popular self-hosted AI interface
+  - Co-authored **[PR #17282](https://github.com/open-webui/open-webui/pull/17282)**
 
 ---
 
